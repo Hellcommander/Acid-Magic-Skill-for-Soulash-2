@@ -30,9 +30,9 @@
 				"third_value": "none"
 			}
 		],
-		"max_stacks": 999,
+		"max_stacks": 10,
 		"duration": 8,
 		"apply_caster": false,
-		"description": "Each stack applies armor breaker 1 and lowers resistance by 1."
+		"description": "Each stack lowers physical resistance by 2, acid, frost and nature resistance by 1, and untyped resistance by 2. Up to 10 stacks."
 	}
 ]

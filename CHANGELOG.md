@@ -9,6 +9,7 @@
 
 ### Changed
 - Mod description now states that the mod was implemented with the aid of AI tools.
+- Corrosion now stacks up to 10 (was 999), in line with vanilla stackers (5 to 10); its tooltip now lists the real resistance reductions. Thermotoxic Spray bleed per damage 0.2 (was 1; the game's Open Wound gives 0.2). Not yet tested in game.
 
 ### Fixed
 - Acid Dart and Hemolysis tooltips said "for 0 turns".

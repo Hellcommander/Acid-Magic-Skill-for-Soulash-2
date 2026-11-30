@@ -10,7 +10,7 @@
 	"duration": 4.0,
 	"effects": {
 		"bleed": 1,
-		"bleed_per_damage": 1.0,
+		"bleed_per_damage": 0.2,
 		"burn": 1,
 		"damage": [
 			4,
