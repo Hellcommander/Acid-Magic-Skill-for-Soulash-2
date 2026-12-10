@@ -50,8 +50,8 @@
 		"image": 6,
 		"effects": [
 			{
-				"effect": "apply_chance",
-				"value": "on_attack_cast:acid_magic_acid_dart",
+				"effect": "on_attack_cast",
+				"value": "acid_magic_acid_dart",
 				"secondary_value": 0.3
 			}
 		],
@@ -162,12 +162,12 @@
 		"image": 8,
 		"effects": [
 			{
-				"effect": "apply_chance",
-				"value": "arendeth_acid_magic_Corrosion",
+				"effect": "on_attack_cast",
+				"value": "acid_magic_corrosive_primer_effect",
 				"secondary_value": 0.25
 			}
 		],
-		"description": "25% chance to apply Magic Corrosion."
+		"description": "Your attacks have a 25% chance to apply Magic Corrosion."
 	},
 	{
 		"id": "acid_magic_lab_safety",
@@ -194,7 +194,7 @@
 		"effects": [
 			{
 				"effect": "stamina_on_stack_consume",
-				"value": "arendeth_acid_magic_Corrosion",
+				"value": "arendeth_acid_magic_corrosion",
 				"secondary_value": 6
 			},
 			{

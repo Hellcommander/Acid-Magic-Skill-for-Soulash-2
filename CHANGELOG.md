@@ -2,6 +2,10 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
+- Catalytic Burst now really casts Acid Dart on 30% of your attacks, and Corrosive Primer really applies Magic Corrosion on 25% of your attacks (both used an effect name the game does not have, so they did nothing).
+- Chemical Recycling's stamina refund pointed at a misspelled Corrosion id (capital C) and never fired; it now uses the real Corrosion stacker.
+
 ### Added
 - Custom sound effects for 13 abilities (Stable Audio, built from Noise Alchemy / Dark Fantasy Studio reference sounds; credit in the mod description). Mod combat sounds are new to Soulash 2, so please report any ability that plays no sound.
 - Rare site Vitriol Mire with a recruitable Erosion Magus.
