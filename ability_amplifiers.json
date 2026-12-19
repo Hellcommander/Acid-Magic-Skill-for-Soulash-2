@@ -135,7 +135,7 @@
 		"bonuses": [
 			{
 				"effect": "turn_damage_to_stacks",
-				"value": "arendeth_acid_magic_cryothermic_catalyst",
+				"value": "arendeth_acid_magic_cryothermic_cast",
 				"secondary_value": 0.6
 			},
 			{
@@ -146,7 +146,7 @@
 		],
 		"image": 9,
 		"duration": 10,
-		"description": "60% Reduces Acid Resistance + 10 duration + convert 60% of damage into Cryothermic Catalyst stacks (2 stamina burn, + 1 frostbite, 2-3 acid, can crit at a 15% chance and scales with magic power per stack)"
+		"description": "Reduce acid resistance by 60% for 10 turns. Convert 60% of damage to stacks that trigger Cryothermic Catalyst."
 	},
 	{
 		"id": "acid_magic_aqua_regia",
@@ -188,11 +188,13 @@
 		"bonuses": [
 			{
 				"effect": "consume_tick_damage",
-				"value": "poison_effect"
+				"value": "poison_effect",
+				"secondary_value": "damage",
+				"third_value": 1.0
 			}
 		],
 		"image": 12,
-		"description": "Acid plus base. Consume Poison on the target when the socketed ability hits."
+		"description": "Consume the target's Poison and deal its remaining damage at once."
 	},
 	{
 		"id": "acid_magic_oleum",

@@ -7,32 +7,55 @@
 			{
 				"effect": "resistance",
 				"value": -2,
-				"third_value": "physical"
+				"secondary_value": "physical"
 			},
 			{
 				"effect": "resistance",
 				"value": -1,
-				"third_value": "acid"
+				"secondary_value": "acid"
 			},
 			{
 				"effect": "resistance",
 				"value": -1,
-				"third_value": "frost"
+				"secondary_value": "frost"
 			},
 			{
 				"effect": "resistance",
 				"value": -1,
-				"third_value": "nature"
+				"secondary_value": "nature"
 			},
 			{
 				"effect": "resistance",
 				"value": -2,
-				"third_value": "none"
+				"secondary_value": "none"
 			}
 		],
 		"max_stacks": 10,
 		"duration": 8,
 		"apply_caster": false,
 		"description": "Each stack lowers physical resistance by 2, acid, frost and nature resistance by 1, and untyped resistance by 2. Up to 10 stacks."
+	},
+	{
+		"id": "arendeth_acid_magic_catalysis",
+		"name": "Catalysis",
+		"image": 0,
+		"effects": [],
+		"max_stacks": 5,
+		"duration": 8,
+		"apply_caster": true,
+		"description": "Stores up to 5 stacks for Unleash Catalysis for 8 turns."
+	},
+	{
+		"id": "arendeth_acid_magic_cryothermic_cast",
+		"name": "Cryothermic Reaction",
+		"image": 0,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "arendeth_acid_magic_cryothermic_catalyst",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "Cast Cryothermic Catalyst once per converted stack, up to 10 casts per hit with the extender.",
+		"casts_per_stacks": 1,
+		"max_casts": 10
 	}
 ]

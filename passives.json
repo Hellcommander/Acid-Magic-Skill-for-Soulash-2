@@ -211,12 +211,12 @@
 		"image": 10,
 		"effects": [
 			{
-				"effect": "apply_chance",
-				"value": "cast_ability_on_hit:acid_magic_catalysis",
+				"effect": "on_attack_cast",
+				"value": "arendeth_acid_magic_Catalysis",
 				"secondary_value": 0.15
 			}
 		],
-		"description": "15% chance when you hit to cast Catalysis."
+		"description": "15% chance on an attack to gain a Catalysis stack."
 	},
 	{
 		"id": "acid_magic_acidara_reagent",

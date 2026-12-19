@@ -4,6 +4,12 @@
 			"turn_damage_to_stacks": {
 				"secondary_value": 1.0
 			}
+		},
+		"acid_magic_hemolysis": {
+			"consume_tick_damage": {
+				"secondary_value": "damage",
+				"third_value": 1.0
+			}
 		}
 	}
 }

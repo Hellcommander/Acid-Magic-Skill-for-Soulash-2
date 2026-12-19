@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 8
 	},
-	"description": "Dissolve armor and expose flesh. Deals ::damage ::damage_type, applies Vulnerable, and corrodes physical armor for ::duration turns. Socket Volatile Catalyst to consume Corrosion",
+	"description": "Deal ::damage ::damage_type damage, apply Vulnerable and add one Corrosion stack. Socket Volatile Catalyst to consume Corrosion for knockback.",
 	"duration": 6.0,
 	"effects": {
 		"damage": [
@@ -14,8 +14,8 @@
 			7
 		],
 		"damage_type": "acid",
-		"effect_per_stack": "arendeth_acid_magic_corrosion",
-		"vulnerable": 1
+		"vulnerable": 1,
+		"stacker_count": 1
 	},
 	"id": "arendeth_acid_magic_Armor_Melt",
 	"image": 6,
@@ -26,5 +26,8 @@
 		"offensive": 2,
 		"utility": 2
 	},
-	"target": "health"
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_acid_magic_corrosion"
+	}
 }
