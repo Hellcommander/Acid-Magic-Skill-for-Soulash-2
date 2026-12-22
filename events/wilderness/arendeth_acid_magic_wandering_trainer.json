@@ -1,0 +1,98 @@
+{
+    "id": "arendeth_acid_magic_wandering_trainer",
+    "name": "Vitriol Field Lessons",
+    "category": "wilderness",
+    "flavor": "A traveling Erosion Magus is offering Acid Magic instruction in this region. A Vitriol Supplier has brought gear and supplies for students.",
+    "icon": 0,
+    "small_icon": 0,
+    "rarity": "uncommon",
+    "trigger": {
+        "base_probability": 0.04
+    },
+    "duration": {
+        "type": "temporary",
+        "days": [
+            15,
+            30
+        ]
+    },
+    "max_per_region": 1,
+    "restrict_biomes": [
+        "swamp",
+        "jungle"
+    ],
+    "effects": [
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_acid_magic_event_trainer",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": []
+        },
+        {
+            "type": "roaming_spawn",
+            "entity": "arendeth_acid_magic_event_merchant",
+            "amount": [
+                1,
+                1
+            ],
+            "spawn_behaviors": [],
+            "trade_list": [
+                {
+                    "id": "347",
+                    "amount": 2
+                },
+                {
+                    "id": "803",
+                    "amount": 2
+                },
+                {
+                    "id": "346",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_acid_magic_training_primer",
+                    "amount": 1
+                },
+                {
+                    "id": "arendeth_acid_magic_practice_kit",
+                    "amount": 2
+                },
+                {
+                    "id": "2004",
+                    "amount": 3
+                },
+                {
+                    "id": "838",
+                    "amount": 2
+                },
+                {
+                    "id": "core_2_Druidic_Rod",
+                    "amount": 1
+                },
+                {
+                    "id": "193",
+                    "amount": 1
+                },
+                {
+                    "id": "855",
+                    "amount": 1
+                },
+                {
+                    "id": "acid_magic_book_of_acid_magic",
+                    "amount": 1
+                },
+                {
+                    "id": "835",
+                    "amount": 3
+                }
+            ]
+        }
+    ],
+    "history_events": {
+        "begin": "A traveling Erosion Magus has arrived to teach acids and corrosion.",
+        "end": "The traveling Erosion Magus has moved on The traveling merchant has also moved on."
+    }
+}
