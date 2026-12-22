@@ -1,13 +1,12 @@
 {
 	"id": "acid_magic_alembic_ward",
 	"name": "Alembic Ward",
-	"description": "Coat yourself in neutralizing salts and reactive bases. Gain strong acid resistance, halve incoming Corrosion, and cleanse existing Corrosion stacks.",
+	"description": "Coat yourself in neutralizing salts. Gain 10 acid resistance for 8 turns.",
 	"target": "self",
 	"range": 0,
 	"effects": {
-		"neutralize": [
-			"arendeth_acid_magic_corrosion"
-		]
+		"damage_type": "acid",
+		"resistance": 10
 	},
 	"cost": {
 		"health": 0,

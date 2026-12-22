@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_acid_dart",
 	"name": "Acid Dart",
-	"description": "Hurl a vitriol dart. Deals ::damage ::damage_type and applies 1 Corrosion stack.",
+	"description": "Hurl a vitriol dart. Deals ::damage ::damage_type and applies 1 Corrosion stack.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "health",
 	"range": 5,
 	"effects": {

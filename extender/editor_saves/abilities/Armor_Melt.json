@@ -1,0 +1,33 @@
+{
+	"animation": "acid_magic_armor_melt_fx",
+	"cast_time": 0.800000011920929,
+	"cooldown": 10.0,
+	"cost": {
+		"health": 0,
+		"stamina": 8
+	},
+	"description": "Deal ::damage ::damage_type damage, apply Vulnerable and add one Corrosion stack. Socket Volatile Catalyst to consume Corrosion for knockback.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
+	"duration": 6.0,
+	"effects": {
+		"damage": [
+			4,
+			7
+		],
+		"damage_type": "acid",
+		"vulnerable": 1,
+		"stacker_count": 1
+	},
+	"id": "arendeth_acid_magic_Armor_Melt",
+	"image": 6,
+	"name": "Armor Melt",
+	"range": 5,
+	"skill": "arendeth_acid_magic",
+	"slots": {
+		"offensive": 2,
+		"utility": 2
+	},
+	"target": "health",
+	"effects_keys": {
+		"stacker": "arendeth_acid_magic_corrosion"
+	}
+}

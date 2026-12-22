@@ -6,7 +6,7 @@
 		"health": 1,
 		"stamina": 5
 	},
-	"description": "Unleash a piercing cone of unstable acid that burns, bleeds, frostbites, and poisons on contact for ::duration turns, dealing ::damage ::damage_type damage. The reaction converts damage dealt into Corrosion stacks, stripping armor and resistance from all affected targets.",
+	"description": "Unleash a piercing cone of unstable acid that burns, bleeds, frostbites, and poisons on contact for ::duration turns, dealing ::damage ::damage_type damage. The reaction converts damage dealt into Corrosion stacks, stripping armor and resistance from all affected targets.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"duration": 4.0,
 	"effects": {
 		"bleed": 1,

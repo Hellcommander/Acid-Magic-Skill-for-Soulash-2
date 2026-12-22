@@ -1,0 +1,56 @@
+[
+	{
+		"id": "arendeth_acid_magic_corrosion",
+		"name": "Corrosion",
+		"image": 0,
+		"effects": [
+			{
+				"effect": "resistance",
+				"value": -2,
+				"secondary_value": "physical"
+			},
+			{
+				"effect": "resistance",
+				"value": -1,
+				"secondary_value": "acid"
+			},
+			{
+				"effect": "resistance",
+				"value": -1,
+				"secondary_value": "frost"
+			},
+			{
+				"effect": "resistance",
+				"value": -1,
+				"secondary_value": "poison"
+			}
+		],
+		"max_stacks": 10,
+		"duration": 8,
+		"apply_caster": false,
+		"description": "Each stack gives -2 physical resistance and -1 acid, frost, and poison resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
+	},
+	{
+		"id": "arendeth_acid_magic_catalysis",
+		"name": "Catalysis",
+		"image": 0,
+		"effects": [],
+		"max_stacks": 5,
+		"duration": 8,
+		"apply_caster": true,
+		"description": "Stores stacks on you for Unleash Catalysis. Stacks up to 5. Lasts 8 turns and refreshes when reapplied."
+	},
+	{
+		"id": "arendeth_acid_magic_cryothermic_cast",
+		"name": "Cryothermic Reaction",
+		"image": 0,
+		"effects": [],
+		"max_stacks": 1,
+		"on_max_stacks_cast": "arendeth_acid_magic_cryothermic_catalyst",
+		"max_stacks_cast_unlock": false,
+		"apply_caster": false,
+		"description": "One stack casts Cryothermic Catalyst immediately. With the extender, converted stacks can trigger it repeatedly, up to 10 casts per hit. This trigger has no timed stacking bonus.",
+		"casts_per_stacks": 1,
+		"max_casts": 10
+	}
+]

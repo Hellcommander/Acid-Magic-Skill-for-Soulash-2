@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_etch",
 	"name": "Etch",
-	"description": "Score a corrosive line. Deals ::damage ::damage_type, pierces multiple foes, and applies Corrosion to each for ::duration turns.",
+	"description": "Score a corrosive line. Deals ::damage ::damage_type, pierces multiple foes, and applies Corrosion to each for ::duration turns.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "line",
 	"range": 6,
 	"effects": {

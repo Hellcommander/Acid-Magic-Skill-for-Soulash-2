@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_fuming_aura_trigger",
 	"name": "Fuming Aura Trigger",
-	"description": "Caustic vapors pulse outward, dealing ::damage ::damage_type, applying Corrosion, weakening armor, and stinging eyes.",
+	"description": "Caustic vapors pulse outward, dealing ::damage ::damage_type, applying Corrosion, weakening armor, and stinging eyes.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "aoe_self",
 	"range": 0,
 	"effects": {

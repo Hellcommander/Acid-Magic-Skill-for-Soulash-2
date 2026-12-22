@@ -1,7 +1,7 @@
 {
 	"id": "arendeth_acid_magic_Catalysis",
 	"name": "Catalysis",
-	"description": "Gain one Catalysis stack.",
+	"description": "Gain one Catalysis stack.\n\nCatalysis - Stores stacks on you for Unleash Catalysis. Stacks up to 5. Lasts 8 turns and refreshes when reapplied.",
 	"target": "self",
 	"range": 0,
 	"cost": {

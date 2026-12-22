@@ -1,0 +1,28 @@
+{
+	"id": "acid_magic_alembic_ward",
+	"name": "Alembic Ward",
+	"description": "Coat yourself in neutralizing salts. Gain 10 acid resistance for 8 turns. With ExtraEffects active, also removes all Corrosion stacks from you.",
+	"target": "self",
+	"range": 0,
+	"effects": {
+		"damage_type": "acid",
+		"resistance": 10,
+		"clear_self_stackers": [
+			"arendeth_acid_magic_corrosion"
+		]
+	},
+	"cost": {
+		"health": 0,
+		"stamina": 8
+	},
+	"cast_time": 0.6,
+	"cooldown": 18.0,
+	"duration": 8.0,
+	"skill": "arendeth_acid_magic",
+	"slots": {
+		"utility": 2,
+		"defensive": 2
+	},
+	"animation": "acid_magic_alembic_ward_fx",
+	"image": 2
+}

@@ -1,0 +1,35 @@
+{
+	"animation": "acid_magic_acid_gag_fx",
+	"cast_time": 0.6000000238418579,
+	"cooldown": 12.0,
+	"cost": {
+		"health": 8,
+		"stamina": 0
+	},
+	"description": "Dissolve the breath from a caster. Deals ::damage ::damage_type, silences, +1 damage per stack and applies Corrosion for ::duration turns.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
+	"duration": 2.0,
+	"effects": {
+		"damage": [
+			2,
+			5
+		],
+		"damage_per_stacks": 1,
+		"damage_type": "acid",
+		"magic_power_damage": 0.699999988079071,
+		"silence": 1,
+		"stacker_count": 1
+	},
+	"effects_keys": {
+		"stacker": "arendeth_acid_magic_corrosion"
+	},
+	"id": "arendeth_acid_magic_Acid_Gag",
+	"image": 12,
+	"name": "Acid Gag",
+	"range": 5,
+	"skill": "arendeth_acid_magic",
+	"slots": {
+		"offensive": 2,
+		"utility": 2
+	},
+	"target": "actor"
+}

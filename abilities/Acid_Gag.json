@@ -6,7 +6,7 @@
 		"health": 8,
 		"stamina": 0
 	},
-	"description": "Dissolve the breath from a caster. Deals ::damage ::damage_type, silences, +1 damage per stack and applies Corrosion for ::duration turns.",
+	"description": "Dissolve the breath from a caster. Deals ::damage ::damage_type, silences, +1 damage per stack and applies Corrosion for ::duration turns.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"duration": 2.0,
 	"effects": {
 		"damage": [

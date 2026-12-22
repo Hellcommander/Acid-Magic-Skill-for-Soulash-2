@@ -6,7 +6,7 @@
 		"health": 0,
 		"stamina": 8
 	},
-	"description": "Deal ::damage ::damage_type damage, apply Vulnerable and add one Corrosion stack. Socket Volatile Catalyst to consume Corrosion for knockback.",
+	"description": "Deal ::damage ::damage_type damage, apply Vulnerable and add one Corrosion stack. Socket Volatile Catalyst to consume Corrosion for knockback.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"duration": 6.0,
 	"effects": {
 		"damage": [

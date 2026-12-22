@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_total_dissolution",
 	"name": "Total Dissolution",
-	"description": "Deals heavy acid damage, applies Corrosion (3) and Vulnerable (1). Corrosion increases damage taken and can be consumed by Runaway Reaction for ::duration turns.",
+	"description": "Deals heavy acid damage, applies Corrosion (3) and Vulnerable (1). Corrosion increases damage taken and can be consumed by Runaway Reaction for ::duration turns.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "health",
 	"range": 6,
 	"effects": {

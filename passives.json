@@ -5,32 +5,32 @@
 		"image": 0,
 		"effects": [
 			{
-				"effect": "statistic",
+				"effect": "statistic_percent",
 				"value": "strength",
-				"secondary_value": 9
+				"secondary_value": 0.1
 			},
 			{
-				"effect": "statistic",
+				"effect": "statistic_percent",
 				"value": "dexterity",
-				"secondary_value": 9
+				"secondary_value": 0.1
 			},
 			{
-				"effect": "statistic",
+				"effect": "statistic_percent",
 				"value": "endurance",
-				"secondary_value": 9
+				"secondary_value": 0.1
 			},
 			{
-				"effect": "statistic",
+				"effect": "statistic_percent",
 				"value": "intelligence",
-				"secondary_value": 9
+				"secondary_value": 0.1
 			},
 			{
-				"effect": "statistic",
+				"effect": "statistic_percent",
 				"value": "willpower",
-				"secondary_value": 9
+				"secondary_value": 0.1
 			}
 		],
-		"description": "+9 to all attributes. Stacks with other combat-branch masteries."
+		"description": "+10% Strength, Dexterity, Endurance, Intelligence and Willpower. Stacks with other combat-branch masteries."
 	},
 	{
 		"id": "acid_magic_chain_reaction",
@@ -203,7 +203,7 @@
 				"secondary_value": 0.1
 			}
 		],
-		"description": "Consuming Magic Corrosion stacks restores 6 stamina each. Rituals cost 10% fewer crafting reagents."
+		"description": "Consuming Magic Corrosion stacks restores 6 stamina each. Rituals cost 10% fewer crafting reagents.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_catalytic_wake",
@@ -224,7 +224,7 @@
 		"image": 5,
 		"effects": [
 			{
-				"effect": "damage_percent",
+				"effect": "damage_type_percent",
 				"value": "acid",
 				"secondary_value": 0.12
 			},

@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_volatile_reaction",
 	"name": "Volatile Reaction",
-	"description": "Mix reagents and detonate. Deals acid damage in an area and applies Corrosion for ::duration turns.",
+	"description": "Mix reagents and detonate. Deals acid damage in an area and applies Corrosion for ::duration turns.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "aoe_target",
 	"range": 6,
 	"effects": {

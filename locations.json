@@ -59,7 +59,7 @@
 						{
 							"chance": 0.33,
 							"entity": "2421",
-							"objective": true,
+							"objective": false,
 							"value": 2000
 						}
 					],
@@ -73,7 +73,8 @@
 							"entities": [
 								"core_2_Acidara_Larva"
 							],
-							"placement": "random_spread"
+							"placement": "random_spread",
+							"objective": true
 						},
 						{
 							"amount": [
@@ -91,7 +92,7 @@
 								1,
 								1
 							],
-							"chance": 0.5,
+							"chance": 1.0,
 							"entities": [
 								"arendeth_acid_magic_Erosion_Magus"
 							]

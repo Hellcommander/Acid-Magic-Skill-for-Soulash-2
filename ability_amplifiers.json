@@ -11,7 +11,7 @@
 			}
 		],
 		"image": 0,
-		"description": "Apply 1 extra Corrosion stack."
+		"description": "Apply 1 extra Corrosion stack.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_fuming_mixture",
@@ -52,7 +52,7 @@
 			}
 		],
 		"image": 3,
-		"description": "Turn half the hit into Corrosion stacks."
+		"description": "Turn half the hit into Corrosion stacks.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_volatile_catalyst",
@@ -67,7 +67,7 @@
 			}
 		],
 		"image": 4,
-		"description": "Knock back 0.25 tiles per Corrosion stack and consume those stacks."
+		"description": "Knock back 0.25 tiles per Corrosion stack and consume those stacks.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_runaway_reaction",
@@ -82,7 +82,7 @@
 			}
 		],
 		"image": 5,
-		"description": "Apply 0.15 Vulnerable per Corrosion stack consumed."
+		"description": "Apply 0.15 Vulnerable per Corrosion stack consumed.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_neutralizing_salts",
@@ -146,7 +146,7 @@
 		],
 		"image": 9,
 		"duration": 10,
-		"description": "Reduce acid resistance by 60% for 10 turns. Convert 60% of damage to stacks that trigger Cryothermic Catalyst."
+		"description": "Reduce acid resistance by 60% for 10 turns. Convert 60% of damage to stacks that trigger Cryothermic Catalyst.\n\nCryothermic Reaction - One stack casts Cryothermic Catalyst immediately. With the extender, converted stacks can trigger it repeatedly, up to 10 casts per hit. This trigger has no timed stacking bonus."
 	},
 	{
 		"id": "acid_magic_aqua_regia",
@@ -164,7 +164,7 @@
 			}
 		],
 		"image": 10,
-		"description": "The solvent that eats gold. Increase area by 1 and apply 2 extra Corrosion."
+		"description": "The solvent that eats gold. Increase area by 1 and apply 2 extra Corrosion.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied."
 	},
 	{
 		"id": "acid_magic_flesh_solvent",

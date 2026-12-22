@@ -3,7 +3,7 @@
 		"id": "arendeth_acid_magic",
 		"name": "Acid Magic",
 		"image": 0,
-		"description": "Acid Magic uses magic created acid to weaken, dissolve, and detonate. Acid Magic is ideal for players who enjoy methodical buildup and armor shredding",
+		"description": "Acid Magic uses magic created acid to weaken, dissolve, and detonate. Acid Magic is ideal for players who enjoy methodical buildup and armor shredding\n\nCraft Vitriol Primer at Adventuring 1 to raise your potential. Craft Vitriol Practice Kit at Adventuring 2 to perform a skill drill.",
 		"combat_skill": true,
 		"exp_sources": [
 			{

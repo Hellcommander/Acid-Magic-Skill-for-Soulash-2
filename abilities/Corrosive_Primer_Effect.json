@@ -1,7 +1,7 @@
 {
 	"id": "acid_magic_corrosive_primer_effect",
 	"name": "Corrosive Primer",
-	"description": "Corrosive Primer: an attack leaves 1 Magic Corrosion stack on the target.",
+	"description": "Corrosive Primer: an attack leaves 1 Magic Corrosion stack on the target.\n\nCorrosion - Each stack gives -2 physical resistance, -1 acid resistance, and -1 frost resistance. Stacks up to 10. Lasts 8 turns and refreshes when reapplied.",
 	"target": "health",
 	"range": 1,
 	"effects": {
